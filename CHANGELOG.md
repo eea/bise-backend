@@ -1,6 +1,52 @@
 # Changelog
 
 
+## [6.1.6-3](https://github.com/eea/bise-backend/releases/tag/6.1.6-3) - 2026-12-15T14:38:30Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.6-2 ~ 6.1.6-3 
+
+##### eeacms/plone-backend:[6.1.6-3](https://github.com/eea/plone-backend/releases/tag/6.1.6-3)
+###### Internal
+
+- ci(jenkins): build, test and push plone-backend image to Docker Hub from Jenkins
+
+On master push eeacms/plone-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 - [`627f99c`](https://github.com/eea/plone-backend/commit/627f99c9670813c5c7da9e77f9cd34de414d2a02)]
+
+### Dependency updates
+
+#### New packages
+
+##### [collective.geolocationbehavior](https://pypi.org/project/collective.geolocationbehavior/#changelog): 1.7.2
+
+##### [plone.formwidget.geolocation](https://pypi.org/project/plone.formwidget.geolocation/#changelog): 3.0.7
+
+### Internal
+
+- chore: add release_docker.yml - [Laszlo Cseh -  [`038814a`](https://github.com/eea/bise-backend/commit/038814af6cfef350aa445d955307c9b1458de2c8)]
+- chore(ci): disable release_docker workflow - [Claudia Ifrim -  [`7eef4e6`](https://github.com/eea/bise-backend/commit/7eef4e671f212aad5ee9644eb00008565c312175)]
+- ci(jenkins): build, test and push bise-backend image to Docker Hub from Jenkins
+
+On master push eeacms/bise-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 -  [`c6882a5`](https://github.com/eea/bise-backend/commit/c6882a587f840c7d73eec626b1307f4899f6e1fe)]
+- ci(jenkins): build and push bise-backend-devel image from Jenkins
+
+On master, right after eeacms/bise-backend:latest is pushed and while it is
+still on the node, build develop/ and push eeacms/bise-backend-devel:latest. - [valentinab25 -  [`bbd1ccf`](https://github.com/eea/bise-backend/commit/bbd1ccfb7437626f74b65a9123f3f70b7aee44f0)]
+- fix(deps): pin collective.geolocationbehavior and plone.formwidget.geolocation
+
+collective.geolocationbehavior 2.0.0 pulls plone.formwidget.geolocation
+4.x, which requires Products.CMFPlone>=6.2 and upgraded the image to
+Plone 6.2.3 / plone.app.layout 7.0.0a8, so Plone failed to start with
+'cannot import name generate_login_name'. Pin the versions from the last
+working image (1.7.2 / 3.0.7). - [valentinab25 -  [`a801e45`](https://github.com/eea/bise-backend/commit/a801e4554388351ce15bf04d87f232140c08aa6b)]
+- test: increase timeouts on plone-site, plone-zeoclient, plone-relstorage
+
+Plone needs about two minutes to start with RelStorage on a busy node,
+more than the previous 10 x 10s. Use 15s x 40 tries, as in msfd-backend. - [valentinab25 -  [`a73396e`](https://github.com/eea/bise-backend/commit/a73396e5911c74ec2708660200ca8478d040c38a)]
+
 ## [6.1.6-2](https://github.com/eea/bise-backend/releases/tag/6.1.6-2) - 2026-11-12T00:31:59Z
 
 ### Plone
