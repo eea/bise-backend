@@ -7,3 +7,6 @@ bise.content==2.7
 mo-sql-parsing==9.376.23121
 mo-parsing==8.376.23121
 XlsxWriter==3.1.0
+# 2.x pulls plone.formwidget.geolocation 4.x, which requires Products.CMFPlone>=6.2
+collective.geolocationbehavior==1.7.2
+plone.formwidget.geolocation==3.0.7
