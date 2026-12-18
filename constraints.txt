@@ -2,6 +2,7 @@
 eea.progress.workflow==3.3
 eea.coremetadata==6.5
 eea.api.visualizationutils==1.4
+eea.api.dataconnector==14.0
 eea.volto.policy==14.3
 bise.content==2.7
 mo-sql-parsing==9.376.23121
