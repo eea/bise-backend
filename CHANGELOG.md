@@ -1,6 +1,17 @@
 # Changelog
 
 
+## [6.1.7-5](https://github.com/eea/bise-backend/releases/tag/6.1.7-5) - 2026-12-22T18:46:40Z
+
+### Internal
+
+- chore: build and push amd64+arm64 images from Jenkins on one agent
+
+One docker agent for the whole job, no Rancher 1 upgrade stage, and the
+devel image (when DEVEL_IMAGE is set) pushed multi-arch as :latest.
+
+The GitHub Actions arm64 image workflow is removed: Jenkins builds both architectures. - [valentinab25 -  [`3efd222`](https://github.com/eea/bise-backend/commit/3efd222816e4db82f3345de0cdcf903b9cba2c8b)]
+
 ## [6.1.7-3](https://github.com/eea/bise-backend/releases/tag/6.1.7-3) - 2026-12-17T01:17:47Z
 
 ### Plone
