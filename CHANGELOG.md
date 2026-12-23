@@ -1,6 +1,21 @@
 # Changelog
 
 
+## [6.1.7-6](https://github.com/eea/bise-backend/releases/tag/6.1.7-6) - 2026-12-23T02:13:04Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.7-3 ~ 6.1.7-4 
+
+##### eeacms/plone-backend:[6.1.7-4](https://github.com/eea/plone-backend/releases/tag/6.1.7-4)
+###### Internal
+
+- ci(betterleaks): use the shared EEA action and add a weekly history audit - [valentinab25 - [`a936721`](https://github.com/eea/plone-backend/commit/a9367219cf93758c8e87a1cc483427b1724c104f)]
+
+### Internal
+
+- ci(betterleaks): use the shared EEA action and add a weekly history audit - [valentinab25 -  [`7d7343a`](https://github.com/eea/bise-backend/commit/7d7343a5192e593ba88118e1d7f943673faf8116)]
+
 ## [6.1.7-5](https://github.com/eea/bise-backend/releases/tag/6.1.7-5) - 2026-12-22T18:46:40Z
 
 ### Internal
